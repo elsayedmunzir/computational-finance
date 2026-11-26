@@ -8,12 +8,15 @@ The library is developed in three phases, each targeting a distinct layer of the
 
 ### Phase 1: Numerical Linear Algebra Core
 
-From-scratch Python implementations of numerical linear algebra algorithms, with verification against NumPy on random matrices.
+From-scratch Python implementations of numerical linear algebra algorithms, with verification against NumPy on test matrices.
 
-- Matrix class with fundamental operations (add, multiply, transpose, determinant)
-- LU decomposition (with and without partial pivoting)
-- QR decomposition (Classical Gram-Schmidt, Modified Gram-Schmidt, Householder)
+- Vector operations (dot product, norms)
+- Matrix norms (Frobenius, 1-norm, infinity-norm, spectral)
+- LU decomposition (Doolittle method)
+- Linear system solvers (forward and backward substitution)
+- LU decomposition with partial pivoting (PLU)
 - Cholesky decomposition for symmetric positive definite matrices
+- QR decomposition (Classical Gram-Schmidt, Modified Gram-Schmidt, Householder)
 - Eigenvalue methods (power iteration, inverse iteration, QR algorithm)
 - Basic Singular Value Decomposition
 

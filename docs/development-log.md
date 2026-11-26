@@ -75,3 +75,14 @@ git commit history.
 - Single element matrix handling with explicit zero check
 - Scipy benchmark tests included for both decomposition and solve
 - 16 tests passing
+
+## 2026-11-26 (Thursday) | Phase 1 Session 6 complete
+
+- Implemented Cholesky decomposition using symmetric positive definite matrix factorization
+- cholesky_decomposition(A) returns tuple (L, L.T) such that A = L @ L.T
+- cholesky_solve(A, b) solves Ax = b using Cholesky factors with forward and backward substitution from Session 4
+- Positive definiteness and singularity detection via np.linalg.eigvalsh eigenvalue check
+- Input validation for non-square, heterogeneous, non-numeric, asymmetric, singular, non-positive-definite, 1D input, and incompatible A/b dimensions
+- Enforces 2D matrix convention (rejects 1D input)
+- Scipy benchmark tests included for both decomposition and solve
+- 21 tests passing
